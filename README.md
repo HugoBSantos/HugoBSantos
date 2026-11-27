@@ -4,7 +4,7 @@ I am a 6th semester Computer Engineering Student at CESUPA, and I'm passionated 
 ## I'm currently focused on learning:
 - Python and SQL
 - Data Engineering
-- Data Modeling
+- Cloud Computing
 
 ## Tech Stack:
 <div align="center">
