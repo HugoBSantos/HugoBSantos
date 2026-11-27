@@ -1,5 +1,5 @@
 # Hi! My name is Hugo.
-I am a 6th semester Computer Engineering Student at CESUPA, and I'm passionated not just about resolving problems, but also about understanding their nature.
+I am a 6th semester Computer Engineering Student at CESUPA, and I'm passionate not just about solving problems, but also about understanding their nature.
 
 ## I'm currently focused on learning:
 - Python and SQL
